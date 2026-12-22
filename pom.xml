@@ -5,7 +5,7 @@
     <parent>
         <groupId>uk.gov.moj.cpp.common</groupId>
         <artifactId>service-parent-pom</artifactId>
-        <version>17.104.5</version>
+        <version>17.104.7</version>
     </parent>
 
     <groupId>uk.gov.moj.cpp.applications.courtorders</groupId>
@@ -20,10 +20,10 @@
         <sonar.jacoco.itReportPath>${project.basedir}/../target/jacoco-it.exec</sonar.jacoco.itReportPath>
         <sonar.report.export.path>sonar-report.json</sonar.report.export.path>
         <sonar.scm.provider>git</sonar.scm.provider>
-        <coredomain.version>17.104.6-CHD-2786-SNAPSHOT</coredomain.version>
-        <usersgroups.version>25.104.52</usersgroups.version>
-        <referencedata.version>17.104.137</referencedata.version>
-        <progression.version>17.104.308</progression.version>
+        <coredomain.version>17.104.7-CHD-2786-SNAPSHOT</coredomain.version>
+        <usersgroups.version>17.104.51</usersgroups.version>
+        <referencedata.version>17.104.149</referencedata.version>
+        <progression.version>17.104.327</progression.version>
         <json-transformer.version>1.0.6</json-transformer.version>
         <elasticsearch-maven-plugin.version>6.13</elasticsearch-maven-plugin.version>
         <elasticsearch.embedded.version>9.2.2</elasticsearch.embedded.version>
